@@ -44,21 +44,29 @@ h2{
     width: 80px;
 }
 
-section {
-    
-    
-   /* margin-left : 300px;
-    margin-right : 300px;*/
-}
 
-div{
-    
+
+.what_id{
+    display : flex;
+    justify-content : row;
 }
 
 
 .sinner{
     height : 425px;
     width : 300px;
+}
+
+.gif{
+    height : 207px;
+    width : 255px;
+     
+}
+
+.id{
+    height : 168px;
+    width : 300px;
+     
 }
 
 .character{
